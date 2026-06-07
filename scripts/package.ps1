@@ -1,4 +1,4 @@
-﻿﻿﻿# Music Player 打包脚本
+# Music Player 打包脚本
 Write-Host "========================================" -ForegroundColor Cyan
 Write-Host "   Music Player 打包程序" -ForegroundColor Cyan
 Write-Host "========================================" -ForegroundColor Cyan

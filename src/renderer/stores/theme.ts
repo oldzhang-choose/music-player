@@ -4,7 +4,7 @@ import { ref, onMounted } from 'vue'
 export type Theme = 'dark' | 'light'
 
 export const useThemeStore = defineStore('theme', () => {
-  const currentTheme = ref<Theme>('dark')
+  const currentTheme = ref<Theme>('light')
 
   function toggleTheme() {
     currentTheme.value = currentTheme.value === 'dark' ? 'light' : 'dark'

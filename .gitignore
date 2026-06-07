@@ -1,1 +1,27 @@
-node_modules
+# 本地音乐文件
+Music/
+downloads/
+
+# 编译产物
+dist/
+build/
+# 但保留图标文件
+!build/*.ico
+!build/*.png
+!build/*.icns
+
+# 打包产物（重要：不要提交打包文件！）
+release-*/
+
+# 开发工具
+.vscode/
+.idea/
+*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 环境变量
+.env
+.env.local
